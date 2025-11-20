@@ -1,0 +1,254 @@
+@charset "UTF-8";
+/*--- Colores 
+#F5F1DC (Crema)
+#0d0f36 (Azul Oscuro/Base)
+#294380 (Azul Medio/Primario)
+#69d2cd (Cian Brillante/Acento)
+---*/
+
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* --- ENCABEZADO --- */
+header {
+    background-color: #294380;  /* Azul  */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    gap: 15px;
+}
+header img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+nav {
+    background-color: #F5F1DC; /*Azul Claro*/
+      /* tono diferente para contraste */
+    text-align: center;
+    padding: 0.8rem;
+}
+nav a {
+    color: #322f3e;
+    margin: 0 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #ffd700; /* dorado al pasar el ratón */
+}
+
+/* --- CONTENIDO PRINCIPAL --- */
+#content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 2rem;
+    background-color: #fff;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* --- MASCOTA --- */
+#robot-mascota {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 180px;
+    height: 200px;
+    z-index: 9999;
+   /* pointer-events: none;  Para que no estorbe al hacer clic */
+}
+
+/* --- SECCIÓN PRINCIPAL --- */
+section {
+    flex: 3;
+}
+article {
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+article img {
+    width: 150px;          /* tamaño más pequeño */
+    height: 150px;         /* igual que el ancho para mantener círculo */
+    border-radius: 50%;    /* forma circular */
+    object-fit: cover;     /* recorta la imagen dentro del círculo */
+    margin-top: 10px;
+    border: 3px solid #fff; /* opcional: borde blanco suave */
+    box-shadow: 0 0 5px rgba(0,0,0,0.2); /* opcional: sombra ligera */
+}
+/*--- Botstrap ---*/
+.card img {
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 2px solid #0046FF;
+}
+
+.card-title {
+    color: #0046FF;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #333;
+}
+/*Carrusel*/
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(8%) sepia(21%) saturate(2716%) hue-rotate(212deg) brightness(100%) contrast(100%);
+}
+#carouselModelViewer .carousel-indicators button {
+    background-color: #0d0f36; 
+    opacity: 0.7; 
+}
+
+#carouselModelViewer .carousel-indicators .active {
+    opacity: 1; 
+}
+/*--- Registro ---*/
+
+.formulario-registro {
+    background-color: #fdfdfd;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+.formulario-registro h3 {
+    color: #0046FF;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tabla-registro {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-registro td {
+    padding: 10px;
+    border: 1px solid #000;
+    vertical-align: middle;
+}
+
+.tabla-registro td:first-child {
+    width: 35%;
+    font-weight: bold;
+    color: #2b2b44;
+}
+
+.tabla-registro input[type="text"],
+.tabla-registro input[type="email"],
+.tabla-registro input[type="password"],
+.tabla-registro input[type="number"],
+.tabla-registro input[type="file"],
+.tabla-registro select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.tabla-registro input[type="color"] {
+    width: 50px;
+    height: 35px;
+    border: 1px solid #000;
+    border-collapse: collapse;
+    cursor: pointer;
+}
+
+.tabla-registro label {
+    margin-right: 15px;
+    
+}
+
+.botones {
+    padding-top: 15px;
+}
+
+.botones button {
+    margin: 5px;
+    width: 120px;
+}
+
+/* --- ASIDE --- */
+aside {
+    flex: 1;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+aside h3 {
+    color: #1e1e2f;
+}
+aside a {
+    color: #2b2b44;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+aside a:hover {
+    color: #ff6600;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    background-color: #1e1e2f;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+footer ul {
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+footer li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 15px;
+}
+footer a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover {
+    color: #ffd700;
+}
+
+/* --- RESPONSIVO (para celulares) --- */
+@media (max-width: 768px) {
+    #content {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    header {
+        flex-direction: column;
+    }
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+}
